@@ -1,2 +1,2 @@
-# DarijaEremija_SuncevSistem
+# SuncevSistem
 ![Slika projekta](SunčevSistem.svg)
